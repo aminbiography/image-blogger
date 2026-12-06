@@ -4,7 +4,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Repository-10-green" alt="Repository No. 10">
   <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-orange" alt="PDF Design to Code">
-  <img src="https://img.shields.io/badge/Status-Archived-lightgrey" alt="Project Status">
 </p>
 
 **Live Website:** https://aminbiography.github.io/image-blogger/
