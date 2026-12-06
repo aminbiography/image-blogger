@@ -6,6 +6,16 @@
   <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-orange" alt="PDF Design to Code">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-10-green"
+       alt="aminbiography | Repository No. 10"
+       width="400" height="56">
+
+  <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-orange"
+       alt="PDF Design to Code"
+       width="400" height="56">
+</p>
+
 **Live Website:** https://aminbiography.github.io/image-blogger/
 
 ---
