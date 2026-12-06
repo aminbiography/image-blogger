@@ -30,6 +30,8 @@ Developed from a PDF design reference, the project translates the planned websit
 - Create dedicated pages for website information and visitor engagement.
 - Establish a foundation for expanding fashion-related content and resources.
 
+---
+
 ## Website Features
 
 ### Homepage
@@ -86,9 +88,9 @@ Social media image assets are included for connecting visitors with social platf
 
 The project includes dedicated pages for additional information and visitor interaction:
 
-- **About** — Information about the website.
-- **Contact** — A dedicated contact page.
-- **Donate** — A page for supporting the project.
+- **About** - Information about the website.
+- **Contact** - A dedicated contact page.
+- **Donate** - A page for supporting the project.
 
 
 ## Technologies Used
