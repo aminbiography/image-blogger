@@ -8,7 +8,7 @@
 
 ---
 
-**live URL:** https://aminbiography.github.io/image-blogger/Index.html
+**live URL:** https://aminbiography.github.io/image-blogger/
   
 ---
  
