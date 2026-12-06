@@ -163,21 +163,7 @@ The project does not include:
 
 The alphabetical and clothing category links are interface elements with placeholder destinations. The search form directs users to Google rather than a dedicated image database.
 
-## Project Status & Documentation
-
-Image Blogger was initially planned as a long-term development initiative focused on digital textile printing and apparel design resources.
-
-The project was discontinued before its complete development objectives could be achieved. The repository is retained as a development archive to preserve the implemented work, original project concept, and supporting design documentation.
-
-The original PDF design reference is available in:
-
-`project-resources/01/Image-Blogger.pdf`
-
-## Live Preview
-
-Explore the published website:
-
-https://aminbiography.github.io/image-blogger/
+---
 
 ## Author
 
