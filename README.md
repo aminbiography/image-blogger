@@ -1,11 +1,20 @@
-# Image Blogger
-### Digital Textile Printing, Fashion House & Apparel Design Directory
-
----
-
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-10-green?style=for-the-badge" alt="aminbiography | Repository No. 10">
   <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-orange?style=for-the-badge" alt="PDF Design to Code">
+</p>
+
+# Image Blogger
+### Digital Textile Printing, Fashion House & Apparel Design Directory
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-10-green?style=for-the-badge" alt="aminbiography | Repository No. 10">
+  <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-orange?style=for-the-badge">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Image%20Blogger-Textile%20Printing-blue?style=for-the-badge" alt="Image Blogger">
+  <img src="https://img.shields.io/badge/Digital%20Textile%20Printing%2C%20Fashion%20House%20%26%20Apparel%20Design%20Directory-Project%20Overview-purple?style=for-the-badge" alt="Digital Textile Printing, Fashion House & Apparel Design Directory">
 </p>
 
 ---
